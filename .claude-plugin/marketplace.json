@@ -1,0 +1,14 @@
+{
+  "name": "oracle",
+  "owner": {
+    "name": "Arcadia Rose",
+    "email": "chaotic.smol@proton.me"
+  },
+  "plugins": [
+    {
+      "name": "oracle",
+      "source": "./",
+      "description": "Knower of all things; Conductor of extensive research and dialectic synthesis"
+    }
+  ]
+}
